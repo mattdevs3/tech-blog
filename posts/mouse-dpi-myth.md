@@ -47,7 +47,8 @@ eDPI = DPI × In-Game Sensitivity
 - **Total Practice Runs:** 18
 
 
-## Findings: Based on my results, there is little difference in performance between low and high dpi settings when sensitivity is converted. The highest average score was 8,431 at 1600 DPI, while the lowest was 8,348 at 12800 DPI.
+## Findings
+Based on my results, there is little difference in performance between low and high dpi settings when sensitivity is converted. The highest average score was 8,431 at 1600 DPI, while the lowest was 8,348 at 12800 DPI.
 This is a difference of about 1% which would support my hypothesis that higher DPI does not mean improvement in aim when sensitivity is the same.
 
 
