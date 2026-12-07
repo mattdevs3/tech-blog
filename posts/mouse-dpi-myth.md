@@ -25,26 +25,25 @@ The experiment is to test six different DPI settings ranging from 400 to 12800 D
 eDPI = DPI × In-Game Sensitivity
 
 ## Results
-+-------+---------------+------+-------+-------+-------+---------+
-| DPI   | Valorant Sens | eDPI | Run 1 | Run 2 | Run 3 | Average |
-+-------+---------------+------+-------+-------+-------+---------+
-| 400   | 0.700         | 280  | 8,298 | 8,412 | 8,340 | 8,350   |
-+-------+---------------+------+-------+-------+-------+---------+
-| 800   | 0.350         | 280  | 8,406 | 8,478 | 8,352 | 8,412   |
-+-------+---------------+------+-------+-------+-------+---------+
-| 1600  | 0.175         | 280  | 8,442 | 8,370 | 8,480 | 8,431   |
-+-------+---------------+------+-------+-------+-------+---------+
-| 3200  | 0.0875        | 280  | 8,388 | 8,466 | 8,418 | 8,424   |
-+-------+---------------+------+-------+-------+-------+---------+
-| 6400  | 0.04375       | 280  | 8,310 | 8,454 | 8,382 | 8,382   |
-+-------+---------------+------+-------+-------+-------+---------+
-| 12800 | 0.021875      | 280  | 8,262 | 8,406 | 8,376 | 8,348   |
-+-------+---------------+------+-------+-------+-------+---------+
-Mouse: Logitech Superstrike 2
-Polling Rate: 2000 Hz
-Scenario: Close Long Strafes Easy
-Constant eDPI: 280
-Total Practice Runs: 18
+## Results
+
+
+
+| DPI | Valorant Sens | eDPI | Run 1 | Run 2 | Run 3 | Average |
+| --- | --- | --- | --- | --- | --- | --- |
+| 400 | 0.700 | 280 | 8,298 | 8,412 | 8,340 | 8,350 |
+| 800 | 0.350 | 280 | 8,406 | 8,478 | 8,352 | 8,412 |
+| 1600 | 0.175 | 280 | 8,442 | 8,370 | 8,480 | 8,431 |
+| 3200 | 0.0875 | 280 | 8,388 | 8,466 | 8,418 | 8,424 |
+| 6400 | 0.04375 | 280 | 8,310 | 8,454 | 8,382 | 8,382 |
+| 12800 | 0.021875 | 280 | 8,262 | 8,406 | 8,376 | 8,348 |
+
+- **Mouse:** Logitech Superstrike 2
+- **Polling Rate:** 2000 Hz
+- **Scenario:** Close Long Strafes Easy
+- **Constant eDPI:** 280
+- **Total Practice Runs:** 18
+
 
 ## Findings: Based on my results, there is little difference in performance between low and high dpi settings when sensitivity is converted. The highest average score was 8,431 at 1600 DPI, while the lowest was 8,348 at 12800 DPI.
 This is a difference of about 1% which would support my hypothesis that higher DPI does not mean improvement in aim when sensitivity is the same.
