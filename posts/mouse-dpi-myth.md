@@ -9,7 +9,10 @@ For my project I will be researching and testing how different mouse DPI setting
 This project will include my own testing along with research to figure out if higher DPI and polling rates have any competitive advantages and if whether they are worth it or not 
 
 
-##Setup/tools
+## Setup/Tools
+
+| Component | Details |
+| --- | --- |
 | Mouse | Logitech Superstrike 2 |
 | Polling Rate | 2000 Hz |
 | Software | Kovaak's Aim Trainer |
@@ -17,9 +20,8 @@ This project will include my own testing along with research to figure out if hi
 | Sensitivity Scale | Valorant |
 | Starting DPI | 800 |
 | Starting Sensitivity | 0.35 |
-| Effective Sensitivity (eDPI) | 280 |
+| eDPI | 280 |
 | Runs per DPI | 3 |
-
 ## Procedure
 The experiment is to test six different DPI settings ranging from 400 to 12800 DPI while keeping the same  sensitivity of 280 eDPI. The sensitivity is converted for each DPI setting using :
 eDPI = DPI × In-Game Sensitivity
