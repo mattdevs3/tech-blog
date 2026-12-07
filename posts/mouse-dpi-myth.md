@@ -44,7 +44,7 @@ eDPI = DPI × In-Game Sensitivity
 - **Polling Rate:** 2000 Hz
 - **Scenario:** Close Long Strafes Easy
 - **Constant eDPI:** 280
-- **Total Practice Runs:** 18
+- **Total Runs:** 18
 
 
 ## Findings
