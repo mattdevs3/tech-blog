@@ -25,7 +25,7 @@ The experiment is to test six different DPI settings ranging from 400 to 12800 D
 eDPI = DPI × In-Game Sensitivity
 
 ## Results
-## Results
+
 
 
 
